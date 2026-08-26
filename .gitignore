@@ -9,6 +9,9 @@ dist/
 web-build/
 expo-env.d.ts
 .expo-*.log
+marketing/instagram/*.zip
+marketing/instagram/platform-*.png
+marketing/instagram/drafts/
 
 # Native
 .kotlin/
