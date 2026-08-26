@@ -1,0 +1,63 @@
+{
+  "expo": {
+    "name": "Sale Cancha",
+    "slug": "salecancha-mobile",
+    "version": "1.0.0",
+    "orientation": "default",
+    "icon": "./assets/images/sale-cancha-icon.png",
+    "scheme": "salecancha",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "icon": "./assets/images/sale-cancha-icon.png",
+      "bundleIdentifier": "com.salecancha.app",
+      "supportsTablet": true,
+      "associatedDomains": ["applinks:salecancha.vercel.app"],
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Sale Cancha usa tu ubicación para ordenar complejos cercanos. Nunca la comparte con los clubes."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#082A1B",
+        "foregroundImage": "./assets/images/sale-cancha-adaptive.png",
+        "monochromeImage": "./assets/images/sale-cancha-monochrome.png"
+      },
+      "package": "com.salecancha.app",
+      "predictiveBackGestureEnabled": true,
+      "intentFilters": [
+        {
+          "action": "VIEW",
+          "autoVerify": true,
+          "data": [{ "scheme": "https", "host": "salecancha.vercel.app", "pathPrefix": "/app" }],
+          "category": ["BROWSABLE", "DEFAULT"]
+        }
+      ],
+      "permissions": ["ACCESS_COARSE_LOCATION", "ACCESS_FINE_LOCATION"]
+    },
+    "web": {
+      "output": "static",
+      "favicon": "./assets/images/sale-cancha-favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#F7F8F2",
+          "image": "./assets/images/sale-cancha-splash.png",
+          "imageWidth": 152,
+          "android": {
+            "image": "./assets/images/sale-cancha-splash.png",
+            "imageWidth": 152
+          }
+        }
+      ],
+      "expo-secure-store",
+      "expo-notifications"
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    }
+  }
+}
